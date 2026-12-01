@@ -62,7 +62,7 @@
     if (window.location.search) { btn.href += window.location.search; }
 
     var params = new URLSearchParams(window.location.search);
-    if (params.get("utm_campaign") === "3pack_bedroom_dorm") {
+   if (params.get("utm_campaign")?.startsWith("3pack_")) {
       document.querySelector(".badge").textContent = "BEST VALUE: 3-PACK WHOLE-HOME BUNDLE (SAVE $30)";
       document.querySelector(".price").innerHTML = "$74.99 <span>($24.99 each &bull; Bathroom + Bedroom + Entryway)</span>";
     }
